@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}Sobre o Senacmon{% endblock %}
+
+{% block content %}
+<div style="max-width: 800px; margin: 0 auto;">
+
+  <div class="card shadow-sm" style="border-radius: 15px;">
+    <div class="card-body p-4 p-md-5">
+      <h1 class="h2 mb-3">Sobre o Senacmon</h1>
+
+      <p class="lead">
+        O Senacmon é um jogo de tabuleiro digital pensado como projeto de programação.
+        A ideia é treinar lógica, tomada de decisão e registro de dados enquanto o
+        jogador se diverte em uma partida solo.
+      </p>
+
+      <hr class="my-4">
+
+      <div class="accordion" id="accordionSobre">
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+              <strong>Como o jogo funciona</strong>
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionSobre">
+            <div class="accordion-body">
+              <ul class="mb-0">
+                <li>Modo solo: um jogador por sessão.</li>
+                <li>Escolha de um Senacmon inicial com elemento água, fogo ou planta.</li>
+                <li>Avanço em um mapa de casas numeradas, definido por rolagem de dado (1 a 6).</li>
+                <li>Cada casa do mapa tem um tipo de zona: neutra, bônus, perda, batalha ou captura.</li>
+                <li>Nas batalhas, o sistema usa vantagem elemental (água &gt; fogo, fogo &gt; planta, planta &gt; água).</li>
+                <li>O jogador pode apostar berries (moeda do jogo) ou apenas batalhar sem aposta.</li>
+                <li>Existe chance de captura pela Equipe Rocket, que bloqueia o jogador por 2 rodadas.</li>
+                <li>A partida termina por limite de rodadas ou quando o saldo de berries chega a zero.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+              <strong>Conceitos principais</strong>
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionSobre">
+            <div class="accordion-body">
+              <ul class="mb-0">
+                <li><strong>Berries:</strong> moeda usada para apostas, o jogador inicia com 100.</li>
+                <li><strong>Zona:</strong> define o que acontece na casa (ganhar, perder, batalhar, ser capturado ou nada).</li>
+                <li><strong>Histórico:</strong> registro dos eventos de cada rodada, como movimentos, bônus, perdas e batalhas.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+              <strong>Por trás das telas</strong>
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionSobre">
+            <div class="accordion-body">
+              <p class="mb-2">
+                Este sistema foi desenvolvido em <strong>Python/Django</strong>, com HTML e CSS no
+                frontend. O domínio do jogo foi organizado em entidades como Jogador, Partida,
+                Mapa, Batalha e Transações de Berries, permitindo registrar de forma estruturada
+                o que acontece em cada rodada.
+              </p>
+
+              <p class="mb-0 text-muted">
+                O objetivo do projeto é unir prática de programação, modelagem de domínio
+                e diversão em um mesmo ambiente.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div> </div>
+  </div> </div>
+{% endblock %}
